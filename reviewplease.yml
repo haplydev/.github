@@ -1,0 +1,3 @@
+# What reviewplease reviews in haplydev. See https://github.com/haplydev/reviewplease
+# Review PRs that people who run a reviewplease worker open, without a review request.
+review_own_prs: true
